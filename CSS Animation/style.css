@@ -1,0 +1,50 @@
+.circle {
+  width: 100px;
+  height: 100px;
+  border: 3px solid black;
+  border-radius: 50%;
+  background-color: red;
+  animation-name: changebg;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes changebg {
+  0% {
+    background-color: red;
+  }
+
+  50% {
+    background-color: yellow;
+  }
+
+  100% {
+    background-color: green;
+  }
+}
+
+#button:hover {
+  background-color: yellow;
+  transition: 1s ease-in;
+  transform: rotate(30deg);
+}
+
+#button {
+  animation-name: text-fade;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes text-fade {
+  0% {
+    color: white;
+  }
+
+  50% {
+    color: grey;
+  }
+
+  100% {
+    color: black;
+  }
+}
